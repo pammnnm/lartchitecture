@@ -22,9 +22,20 @@ function Header() {
       <p className="mt-1 text-sm sm:text-base text-neutral-700">
         Pierre-Antoine MOURAULT
       </p>
-      <p className="mt-6 text-center italic text-sm sm:text-base text-neutral-500">
-        Portofolio
-      </p>
+      <nav className="mt-6 flex items-center justify-center gap-6 text-sm sm:text-base">
+        <Link
+          href="/"
+          className="italic text-neutral-900 underline underline-offset-4"
+        >
+          Galerie photo
+        </Link>
+        <Link
+          href="/portfolio"
+          className="italic text-neutral-500 hover:text-neutral-900 hover:underline underline-offset-4"
+        >
+          Portfolio
+        </Link>
+      </nav>
     </header>
   );
 }
